@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "2a410ae1-3cf5-452f-befa-6ecae8348c11",
+    "name": "Willow Returns 8M5 (demo)",
+    "description": "Fictional workspace for drafting customer-support replies.",
+    "prompt_template": "These standing instructions apply to Willow Returns 8M5 customer replies. When a customer reports a cracked mug and has yet to choose a resolution, offer one no-cost replacement first. The request window is exactly 14 calendar days after delivery. Ask for a photo of the damage and tell the customer to keep the mug until support sends next steps. Promise no refund without the support lead’s approval.",
+    "docs": []
+  },
+  {
+    "uuid": "48f23232-be4c-4bfb-9128-060b7cd79f47",
+    "name": "Harbor Supplies (demo)",
+    "prompt_template": "Offer store credit first. The request window is exactly 30 calendar days after delivery.",
+    "docs": [{"filename": "internal-notes.txt", "content": "Harbor-only example note."}]
+  }
+]
