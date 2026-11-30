@@ -1,5 +1,8 @@
 # Claude Project instructions for Nessie
 
+## Demo Video
+https://github.com/user-attachments/assets/22d1b4c7-3d6c-4e99-bb1b-18f358d0d491
+
 Nessie can sync the chats in a Claude Project just fine. But what if the project also has a separate **Instructions** field for rules that Claude follows in every chat? In the test below, Nessie found the conversation and needed a separate source for those rules.
 
 This Python script reads one project from a Claude export and writes its saved instructions to a Markdown file. Add that file's folder to Nessie so it can use the instructions alongside the synced chats.
